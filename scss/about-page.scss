@@ -1,0 +1,111 @@
+.about-page{
+   width: 90%;
+   margin: 0 auto;
+
+    .container1{
+        width: 100%;
+        height: auto;
+      //   background-color: cadetblue;
+        display: flex;
+        
+
+        .img-container{
+            width: 290px;
+            height: 400px;
+            background-image: url('../images/about-photo.jpg');
+            // background-color: coral;
+            background-size: cover;
+            background-position: center;
+
+        }
+        .text-container{
+            width: 70%;
+            margin-top: -10px;
+            height: auto;
+            margin: 0 20px;
+            // background-color: aquamarine;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: left;
+            display: flex;
+            flex-direction: column;
+            padding: 20px;
+
+         h1{
+            // background-color: blueviolet;
+            font-size: 26px;
+            margin-bottom: 20px;
+            font-weight: bold;
+            text-align: center;
+         }
+         h2{
+            // background-color: burlywood;
+            padding: 20px;
+            font-size: 20px;
+            margin-bottom: 15px;
+            font-weight: 200;
+            text-align: center;
+
+         }
+         p{
+            font-size: 11px;
+            font-weight: normal;
+            
+         }
+
+    }
+
+}
+
+.container2{
+        width: 100%;
+        height: auto;
+      //   background-color: cadetblue;
+        display: flex;
+        margin-top: 100px;
+
+        .img-container{
+            width: 290px;
+            height: 400px;
+            background-image: url('../images/about-photo-two.jpg');
+            // background-color: coral;
+            background-size: cover;
+            background-position: center;
+
+        }
+        .text-container{
+            width: 70%;
+            margin-top: -10px;
+            height: auto;
+            margin: 0 20px;
+            // background-color: aquamarine;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: left;
+            display: flex;
+            flex-direction: column;
+            padding: 20px;
+
+         h1{
+            // background-color: blueviolet;
+            font-size: 26px;
+            margin-bottom: 20px;
+            font-weight: bold;
+            text-align: center;
+         }
+         h2{
+            // background-color: burlywood;
+            font-size: 20px;
+            margin-bottom: 15px;
+            font-weight: 200;
+            text-align: center;
+
+         }
+         p{
+            font-size: 11px;
+            font-weight: normal;
+            
+         }
+
+    }
+
+}
+}
